@@ -19,6 +19,8 @@ fee & equity based participation
 business plans https://think-lab.github.io/how-it-works/
 ### crypto crowdfunding platform  
 local investment opportunities 
+***
+
 #### think-lab
 https://think-lab.github.io/d/206/
 <ul><li><a href="https://osf.io/">Open Science Framework</a></li><li><a href="https://sciencematters.io">Sciencematters</a></li><li><a href="http://riojournal.com">Research Ideas and Outcomes</a></li><li><a href="https://www.empiri.co">Empiri</a></li><li><a href="http://www.sjscience.org">The Self-Journal of Science</a></li></ul>
