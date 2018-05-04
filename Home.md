@@ -4,7 +4,7 @@ _education the only coin excepted everywhere_
   
 A rural investment DAO crypto currency for exceptional students  
   
-## user stories
+## user stories & coin flows
 ### donors 
 ### investors
 ### volunteers
